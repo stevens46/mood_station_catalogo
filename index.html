@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre las prendas, novedades y ofertas de Mood Station. Consulta disponibilidad y realiza tu pedido por WhatsApp.">
+  <meta name="theme-color" content="#171717">
+  <title>Mood Station | Moda y ofertas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="announcement">✨ NUEVAS PRENDAS Y OFERTAS · CONSULTA POR WHATSAPP</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Mood Station, inicio">
+      <span class="brand-mark">M</span>
+      <span class="brand-name">mood<span>station</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#catalogo">Catálogo</a><a href="#ofertas">Ofertas</a><a href="#nosotros">Nosotros</a>
+    </nav>
+    <button class="cart-button" id="open-cart" aria-label="Ver pedido">
+      <span>Mi pedido</span><span class="cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">TU ESTILO, TU MOOD</p>
+        <h1>Encuentra tu<br><span>próximo look.</span></h1>
+        <p class="hero-description">Explora nuestras prendas, descubre ofertas y consulta la disponibilidad directamente con nosotros.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalogo">Ver catálogo <span>↗</span></a>
+          <a class="text-link" href="#ofertas">Explorar ofertas</a>
+        </div>
+        <div class="hero-note"><span class="live-dot"></span> Atención y pedidos por WhatsApp</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="hero-sticker"><strong>NEW</strong><span>looks<br>for you</span></div>
+        <div class="hero-caption">MOOD STATION · PANGOA</div>
+      </div>
+    </section>
+
+    <section class="benefit-strip" aria-label="Beneficios">
+      <div><span class="benefit-icon">✦</span><span>Prendas para tu estilo</span></div>
+      <div><span class="benefit-icon">%</span><span>Ofertas especiales</span></div>
+      <div><span class="benefit-icon">↗</span><span>Pedidos por WhatsApp</span></div>
+    </section>
+
+    <section class="section offers-section" id="ofertas">
+      <div class="section-heading">
+        <div><p class="eyebrow red">NO TE LAS PIERDAS</p><h2>Ofertas <span>destacadas.</span></h2></div>
+        <p>Promociones seleccionadas para renovar tu look.</p>
+      </div>
+      <div class="offer-grid" id="offer-grid"></div>
+    </section>
+
+    <section class="section catalog-section" id="catalogo">
+      <div class="section-heading catalog-heading">
+        <div><p class="eyebrow red">ENCUENTRA TU FAVORITO</p><h2>Explora el <span>catálogo.</span></h2></div>
+        <p>Consulta tallas, colores y disponibilidad antes de realizar tu pedido.</p>
+      </div>
+      <div class="catalog-toolbar">
+        <label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Buscar una prenda..." aria-label="Buscar productos"></label>
+        <select id="category-filter" aria-label="Filtrar por categoría">
+          <option value="todos">Todas las categorías</option>
+          <option value="Polos">Polos</option><option value="Camisas">Camisas</option>
+          <option value="Pantalones">Pantalones</option><option value="Shorts">Shorts</option>
+          <option value="Vestidos">Vestidos</option><option value="Blusas">Blusas</option>
+        </select>
+        <label class="offer-filter"><input type="checkbox" id="offers-only"> Solo ofertas</label>
+      </div>
+      <div class="catalog-meta"><span id="results-count">Productos</span><span class="stock-legend"><i class="legend-dot available"></i> Disponible <i class="legend-dot low"></i> Pocas unidades <i class="legend-dot out"></i> Agotado</span></div>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>No encontramos productos con esos filtros. Prueba otra búsqueda.</div>
+    </section>
+
+    <section class="stock-banner">
+      <div><p class="eyebrow">DISPONIBILIDAD ACTUALIZADA</p><h2>Que no se te<br>escape tu favorito.</h2><p>Revisa el estado de cada prenda y consulta las últimas unidades por WhatsApp.</p></div>
+      <div class="stock-pills"><span class="stock-pill"><i class="legend-dot available"></i> Disponible</span><span class="stock-pill"><i class="legend-dot low"></i> A punto de agotarse</span><span class="stock-pill"><i class="legend-dot last"></i> Últimas unidades</span><span class="stock-pill"><i class="legend-dot out"></i> Agotado</span></div>
+    </section>
+
+    <section class="section about-section" id="nosotros">
+      <div class="about-mark">M.</div>
+      <div><p class="eyebrow red">SOMOS MOOD STATION</p><h2>Tu estilo cambia.<br><span>Tu mood también.</span></h2><p>Somos una tienda de moda en San Martín de Pangoa. Explora nuestro catálogo digital y escríbenos para consultar los detalles de cada prenda.</p><a class="text-link" href="#contacto">Conoce cómo comprar ↗</a></div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div><p class="eyebrow">¿LISTO PARA ELEGIR?</p><h2>Tu próximo look<br>está a un mensaje.</h2></div>
+      <a class="button button-light" id="contact-whatsapp" href="#" target="_blank" rel="noopener">Escríbenos por WhatsApp <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">M</span><span class="brand-name">mood<span>station</span></span></a>
+    <p>Moda · Ofertas · Pangoa</p>
+    <p class="footer-address">Av. España 247, San Martín de Pangoa, Junín<br><small>Dirección de referencia pendiente de confirmación.</small></p>
+    <span class="copyright">© <span id="year"></span> Mood Station. Todos los derechos reservados.</span>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Mi pedido" aria-hidden="true">
+    <div class="cart-header"><div><p class="eyebrow red">TU SELECCIÓN</p><h2>Mi pedido</h2></div><button class="icon-button" id="close-cart" aria-label="Cerrar">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer"><p class="cart-disclaimer">El pedido se confirmará por WhatsApp. Los precios y la disponibilidad deben ser confirmados por la tienda.</p><button class="button button-whatsapp" id="send-order">Continuar por WhatsApp ↗</button></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
